@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AtmoGraph
 
 AtmoGraph is a prototype supply-chain ripple-effect prediction system combining a Neo4j knowledge graph, NLP disruption detection, a PyTorch Geometric graph convolutional network, FastAPI, and an interactive React/D3 dashboard.
